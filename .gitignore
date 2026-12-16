@@ -33,4 +33,8 @@ storybook-static/
 /playwright-report/
 /playwright/.cache/
 
-/.npm-only-allow
+/.npm-only-allow.vercel
+node_modules/
+*.bak
+*.log
+__pycache__/
